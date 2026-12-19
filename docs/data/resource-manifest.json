@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "resources": [
+    {
+      "id": "sanskrit-sandhi",
+      "version": "872cba350b4453aa8d2920e6c3b0700dc976deb8",
+      "formatVersion": 1,
+      "url": "https://raw.githubusercontent.com/zeevVladimirBelkin/aynayn-helper-site/872cba350b4453aa8d2920e6c3b0700dc976deb8/docs/data/sanskrit-sandhi/sanskrit-sandhi-full.json.gz",
+      "size": 7894027,
+      "sha256": "92b77f7a6af35e0f311df3703e9d79b152ed3d8061d9df27f0b518e288ccbd78",
+      "format": "json",
+      "compression": "gzip"
+    }
+  ]
+}
