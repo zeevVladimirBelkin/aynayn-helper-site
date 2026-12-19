@@ -12,9 +12,9 @@ Keep the body of `docs/result.html` empty. AynAyn checks that it received the ex
 
 Files under `docs/data/` are published as separate resources that AynAyn can download when needed. Each dataset carries its own attribution and license. The [resource manifest](docs/data/resource-manifest.json) identifies versioned downloads, their formats, sizes, and SHA-256 checksums. Users can manage installed resources in the Downloads tab.
 
-### Full Sanskrit sandhi index
+### Sanskrit Sandhi Index
 
-The full index contains **609,219 unique spellings** with corpus-based sandhi analyses, replacing the reduced index previously bundled with AynAyn. Starting with version 5.8, the extension downloads the full index on demand and stores it locally. Ordinary lookups remain available without the index; sandhi and morphological segmentation require it. Its UTF-8 JSON contains `splits` and `models` for Vedic and classical Sanskrit. The gzip file is intended for installation on demand. [Download the full Sanskrit sandhi index](https://zeevvladimirbelkin.github.io/aynayn-helper-site/data/sanskrit-sandhi/sanskrit-sandhi-full.json.gz)
+The index currently contains **609,219 unique spellings** with corpus-based sandhi analyses, replacing the reduced index previously bundled with AynAyn. Starting with version 5.8, the extension downloads the index on demand and stores it locally. Ordinary lookups remain available without the index; sandhi and morphological segmentation require it. Its UTF-8 JSON contains `splits` and `models` for Vedic and classical Sanskrit. The gzip file is intended for installation on demand. [Download the Sanskrit Sandhi Index](https://zeevvladimirbelkin.github.io/aynayn-helper-site/data/sanskrit-sandhi/sanskrit-sandhi-full.json.gz)
 
 | Property | Value |
 | --- | --- |
