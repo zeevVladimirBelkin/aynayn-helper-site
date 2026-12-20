@@ -3,7 +3,7 @@
   "resources": [
     {
       "id": "sanskrit-sandhi",
-      "version": "2026.12.19.2",
+      "version": "2026.12.20.1",
       "formatVersion": 1,
       "url": "https://raw.githubusercontent.com/zeevVladimirBelkin/aynayn-helper-site/872cba350b4453aa8d2920e6c3b0700dc976deb8/docs/data/sanskrit-sandhi/sanskrit-sandhi-full.json.gz",
       "size": 7894027,
